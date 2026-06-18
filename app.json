@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Unistyles Gradient Repro",
+    "slug": "unistyles-gradient-repro",
+    "version": "0.0.1",
+    "orientation": "portrait",
+    "newArchEnabled": true,
+    "platforms": ["android", "ios"],
+    "android": {
+      "package": "com.lugg.unistylesgradientrepro"
+    },
+    "ios": {
+      "bundleIdentifier": "com.lugg.unistylesgradientrepro"
+    },
+    "plugins": ["expo-dev-client"]
+  }
+}

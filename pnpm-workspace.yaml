@@ -1,0 +1,2 @@
+patchedDependencies:
+  react-native-unistyles@3.2.4: patches/react-native-unistyles@3.2.4.patch
